@@ -1,2 +1,0 @@
-# Wlovesscanner
-Mena janan
